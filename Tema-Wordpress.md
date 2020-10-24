@@ -1,0 +1,1 @@
+No site [Temas Wordpress](https://brtemaswordpress.blogspot.com/), existem diversos recursos e dicas com as mais variadas categorias.
